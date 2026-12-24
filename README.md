@@ -1,157 +1,233 @@
-3rd Semester Lab Companion
+<div align="center">
 
-A simple, interactive companion for 3rd-semester engineering lab experiments. This repository brings together Data Structures, Java Programming, and Git experiments in one place.
+# 3rd Semester Lab Companion
 
-The project is designed to help students access source code, understand lab experiments, and practise programs easily.
+**A centralised collection of Data Structures, Java Programming, and Git lab experiments for engineering students.**
 
-📚 What's Included
+![C](https://img.shields.io/badge/Language-C-blue)
+![Java](https://img.shields.io/badge/Language-Java-orange)
+![Tools](https://img.shields.io/badge/Tools-Git%20%7C%20Python-informational)
+![Experiments](https://img.shields.io/badge/Experiments-30-success)
+![Status](https://img.shields.io/badge/Status-Educational-lightgrey)
 
-This repository contains 30 lab experiments across three subjects.
+[Overview](#overview) •
+[Modules](#modules) •
+[Features](#features) •
+[Technology Stack](#technology-stack) •
+[Project Workflow](#project-workflow) •
+[Getting Started](#getting-started) •
+[Limitations](#limitations)
 
-1. Data Structures (DSA) — 10 Programs
-
-- Library Management System
-- Sparse Matrix Addition and Transpose
-- Stack Operations Using Array
-- Printer Queue Using Queue
-- Binary Tree Traversals
-- Infix to Postfix Conversion
-- Student Records Using Linked List
-- Machine Parts Repository
-- Binary Search Tree Operations
-- City Graph and Traversal
-
-2. Java Programming — 8 Programs
-
-- Matrix Addition
-- Stack Operations Using Class
-- Student Records
-- Shape Polymorphism
-- Resizable Interface
-- Packages in Java
-- User-Defined Exception
-- Multithreading
-
-3. Git Experiments — 12 Guides
-
-- Git Repository Initialization
-- Branch Creation and Merging
-- Git Stash
-- Cloning a Repository
-- Fetch and Rebase
-- Merge with Custom Commit Message
-- Lightweight Tags
-- Cherry-Pick Commit Range
-- Viewing Commit Details
-- Filtering Commits by Author and Date
-- Viewing Recent Commits
-- Reverting a Commit
-
-✨ Features
-
-- Interactive terminal-based menu.
-- Browse DSA and Java source programs.
-- View and copy source code.
-- Optionally compile and run supported programs.
-- Step-by-step Git experiment guides.
-- Windows launcher for easy startup.
-- Simple structure suitable for lab practice and revision.
-
-🛠️ Requirements
-
-Install the following tools if you want to compile and run the programs:
-
-- Python 3
-- GCC compiler for C programs
-- Java Development Kit (JDK) for Java programs
-- Git for practising Git experiments
-
-You can still browse the source code without installing all these tools.
-
-🚀 Getting Started
-
-1. Clone the Repository
-
-git clone https://github.com/Shibanhafiz/3rd-Semester-Lab-Companion.git
-
-2. Open the Project Folder
-
-cd 3rd-Semester-Lab-Companion
-
-3. Run the Companion
-
-On Windows, use the included launcher:
-
-start.bat
-
-Alternatively, run the Python menu:
-
-python main.py
-
-If your system uses "python3":
-
-python3 main.py
-
-💻 Running Individual Programs
-
-C Programs
-
-Compile a C program using GCC:
-
-gcc program.c -o program
-
-Run it:
-
-./program
-
-On Windows:
-
-program.exe
-
-Java Programs
-
-Compile:
-
-javac Program.java
-
-Run:
-
-java Program
-
-Some Java experiments use packages or multiple source files. Follow the corresponding source structure when compiling those programs.
-
-🎯 Purpose
-
-This project aims to make lab preparation easier by keeping commonly used 3rd-semester experiments organised and accessible.
-
-It can be used for:
-
-- Lab examination preparation.
-- Understanding basic programming concepts.
-- Practising C and Java programs.
-- Learning essential Git commands.
-- Quick revision before practical examinations.
-
-⚠️ Note
-
-These programs and guides are intended for educational purposes. Review the source code and understand the logic before using it in lab examinations.
-
-Some experiments may have implementation limitations based on their original source code.
-
-🤝 Contributions
-
-Suggestions, improvements, and contributions are welcome.
-
-If you find an issue or want to improve the project, feel free to open an issue or submit a pull request.
-
-👨‍💻 Author
-
-Shiban Hafiz
-
-B.E. Artificial Intelligence and Machine Learning Student
-
-- GitHub: "@Shibanhafiz" (https://github.com/Shibanhafiz)
+</div>
 
 ---
 
-⭐ If this repository helps you with your lab preparation, consider giving it a star!
+## Overview
+
+3rd Semester Lab Companion is an educational repository designed to organise and simplify practical lab preparation for engineering students. It brings together C programming exercises, Java programs, and Git command-line experiments in a single repository, along with a terminal-based companion for accessing and practising the programs.
+
+The project focuses on making lab source code easier to access, understand, execute, and revise.
+
+### Core Objectives
+
+- Organise semester lab experiments in one repository.
+- Provide accessible source code for practical exercises.
+- Simplify program execution and revision.
+- Demonstrate fundamental Data Structures and Java concepts.
+- Provide practical exposure to Git commands and workflows.
+
+## Features
+
+- **Organised Experiments** — separate collections for DSA, Java, and Git.
+- **Terminal Companion** — an interactive menu for navigating the available experiments.
+- **Source Code Viewer** — access program source code through the companion.
+- **Copy Source** — copy source code for practice and reference.
+- **Compile and Run** — optional execution support for compatible C and Java programs.
+- **Git Guides** — practical command examples for common Git operations.
+- **Windows Launcher** — start the companion using the included batch launcher.
+
+## Modules
+
+### 1. Data Structures and Algorithms (C)
+
+10 selected experiments covering fundamental data structures and algorithms.
+
+| No. | Experiment |
+|---|---|
+| 01 | Library Management System |
+| 02 | Sparse Matrix Addition and Transpose |
+| 03 | Stack Operations Using Array |
+| 04 | Printer Queue |
+| 05 | Binary Tree Traversals |
+| 06 | Infix to Postfix Conversion |
+| 07 | Student Records Using Linked List |
+| 08 | Machine Parts Repository |
+| 09 | Binary Search Tree Operations |
+| 10 | City Graph and Traversal |
+
+### 2. Java Programming
+
+8 experiments covering object-oriented programming and core Java concepts.
+
+| No. | Experiment |
+|---|---|
+| 01 | Matrix Addition |
+| 02 | Stack Using Class |
+| 03 | Student Records |
+| 04 | Shape Polymorphism |
+| 05 | Resizable Interface |
+| 06 | Packages in Java |
+| 07 | User-Defined Exception |
+| 08 | Multithreading |
+
+### 3. Git Experiments
+
+12 practical guides covering essential Git commands and repository workflows.
+
+| No. | Experiment |
+|---|---|
+| 01 | Repository Initialization |
+| 02 | Branch Creation and Merging |
+| 03 | Git Stash |
+| 04 | Cloning a Repository |
+| 05 | Fetch and Rebase |
+| 06 | Merge with Custom Commit Message |
+| 07 | Lightweight Tags |
+| 08 | Cherry-Pick Commit Range |
+| 09 | Viewing Commit Details |
+| 10 | Filtering Commits by Author and Date |
+| 11 | Viewing Recent Commits |
+| 12 | Reverting a Commit |
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| C | Data Structures experiments |
+| Java | Java programming experiments |
+| Python | Interactive terminal companion |
+| Git | Version control experiments |
+| Batch Script | Windows launcher |
+
+## Project Workflow
+
+The companion provides a central entry point for navigating the lab materials.
+
+```mermaid
+flowchart TD
+    A["Start Companion"] --> B["Main Menu"]
+    B --> C["Data Structures"]
+    B --> D["Java Programming"]
+    B --> E["Git Experiments"]
+    C --> F["Select C Program"]
+    D --> G["Select Java Program"]
+    E --> H["Select Git Guide"]
+    F --> I["View / Copy / Run"]
+    G --> I
+    H --> J["Read Commands and Steps"]
+    I --> K["Return to Main Menu"]
+    J --> K
+    K --> B
+```
+
+## Getting Started
+
+### Prerequisites
+
+Install the tools needed for the experiments you want to run:
+
+- Python 3
+- GCC compiler
+- Java Development Kit (JDK)
+- Git
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Shibanhafiz/3rd-Semester-Lab-Companion.git
+cd 3rd-Semester-Lab-Companion
+```
+
+### Run the companion
+
+**Windows:**
+
+```bat
+start.bat
+```
+
+**Linux / Ubuntu:**
+
+```bash
+python3 main.py
+```
+
+### Running individual C programs
+
+```bash
+gcc program.c -o program
+./program
+```
+
+### Running individual Java programs
+
+```bash
+javac Program.java
+java Program
+```
+
+For experiments containing multiple Java files or packages, compile using their corresponding source structure.
+
+## Repository Structure
+
+- **DSA** — C source programs
+- **Java** — Java source programs
+- **Git** — practical Git experiment guides
+- **Companion** — interactive terminal application
+- **README** — project documentation
+- **Launcher** — Windows startup script
+
+Refer to the repository files for exact source-file names and directory layout.
+
+## Learning Outcomes
+
+Through this project, students can practise:
+
+- Fundamental data structures and algorithms.
+- Stack, queue, tree, linked list, and graph operations.
+- Java classes, inheritance, interfaces, and polymorphism.
+- Exception handling and multithreading.
+- Git repository management and version control workflows.
+- Compiling and executing C and Java applications.
+
+## Future Improvements
+
+- Add experiment-wise explanations and sample outputs.
+- Include screenshots of program execution.
+- Improve the interactive terminal interface.
+- Add additional semester experiments as they become available.
+
+## Author
+
+**Shiban Hafiz**
+B.E. Artificial Intelligence and Machine Learning, Anjuman Institute of Technology and Management
+
+GitHub: [@Shibanhafiz](https://github.com/Shibanhafiz)
+
+## License
+
+No license has been specified for this repository. Confirm licensing terms with the author before reusing or redistributing the material.
+
+## Limitations
+
+- Intended for educational and lab-practice purposes.
+- Some programs may have limitations based on their original implementations.
+- Git experiments are instructional guides and may require repository-specific values.
+- Compiler and execution requirements depend on the individual program.
+- No license is specified (see above).
+
+---
+
+<p align="center">
+  Built for learning, practising, and simplifying lab preparation.
+</p>
