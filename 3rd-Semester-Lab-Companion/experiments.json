@@ -1,0 +1,92 @@
+[
+  {
+    "title": "DSA Part A 1 \u2014 Library Management System",
+    "source": "dsa/part-a/01-library-management/library_management.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part A 2 \u2014 Sparse Matrix Addition and Transpose",
+    "source": "dsa/part-a/02-sparse-matrix/sparse_matrix.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part A 3 \u2014 Stack using Array",
+    "source": "dsa/part-a/03-stack-array/stack.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part A 4 \u2014 Printer Queue",
+    "source": "dsa/part-a/04-printer-queue/printer_queue.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part A 6 \u2014 Binary Tree and Traversals",
+    "source": "dsa/part-a/06-binary-tree/binary_tree.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part B 1 \u2014 Infix to Postfix",
+    "source": "dsa/part-b/01-infix-postfix/infix_postfix.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part B 2 \u2014 Student Linked List",
+    "source": "dsa/part-b/02-student-linked-list/student_list.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part B 3 \u2014 Machine Parts Repository",
+    "source": "dsa/part-b/03-machine-parts/parts_repository.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part B 4 \u2014 Binary Search Tree",
+    "source": "dsa/part-b/04-binary-search-tree/bst.c",
+    "language": "c"
+  },
+  {
+    "title": "DSA Part B 6 \u2014 City Connectivity Graph",
+    "source": "dsa/part-b/06-city-graph/city_graph.c",
+    "language": "c"
+  },
+  {
+    "title": "Java 1 \u2014 Matrix Addition",
+    "source": "java/01-matrix-addition/MATRIX.java",
+    "language": "java"
+  },
+  {
+    "title": "Java 2 \u2014 Stack Class",
+    "source": "java/02-stack-class/prog2.java",
+    "language": "java"
+  },
+  {
+    "title": "Java 3 \u2014 Student Details",
+    "source": "java/03-student-details/prog3.java",
+    "language": "java"
+  },
+  {
+    "title": "Java 4 \u2014 Shape Polymorphism",
+    "source": "java/04-shape-polymorphism/prog4.java",
+    "language": "java"
+  },
+  {
+    "title": "Java 5 \u2014 Resizable Interface",
+    "source": "java/05-resizable-interface/prog5.java",
+    "language": "java"
+  },
+  {
+    "title": "Java 6 \u2014 Package",
+    "source": "java/06-package/Main.java",
+    "language": "java"
+  },
+  {
+    "title": "Java 7 \u2014 Custom Exception",
+    "source": "java/07-custom-exception/prog7.java",
+    "language": "java"
+  },
+  {
+    "title": "Java 8 \u2014 Multithreading",
+    "source": "java/08-multithreading/prog8.java",
+    "language": "java"
+  }
+]
